@@ -1,0 +1,16 @@
+{
+  "rate_too_high": {
+    "temperature": 0.5679666666666666,
+    "humidity": 2.287913833333333,
+    "light": 102.90929550000001,
+    "pH": 0.23026666666666668,
+    "electrical_conductivity": 0.17129804999999998
+  },
+  "flatline_std": {
+    "temperature": 1.113962026556534,
+    "humidity": 4.4337914792371125,
+    "light": 199.12674991423117,
+    "pH": 0.4441145380207053,
+    "electrical_conductivity": 0.3343257233926675
+  }
+}

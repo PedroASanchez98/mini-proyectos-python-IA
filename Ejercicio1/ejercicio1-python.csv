@@ -1,0 +1,101 @@
+id,nombre,email,fecha_registro,pais,edad
+1,Ana López,ana.lopez@gmail.com,2023-01-15,ES,34
+2,Carlos Pérez,carlos.perez@@hotmail.com,15/02/2023,ES,45
+3,María Gómez,maria.gomez@gmail.com,2023/03/01,MX,29
+4,Juan Torres,,2023-03-20,AR,41
+5,Ana López,ana.lopez@gmail.com,2023-01-15,ES,34
+6,Lucía Fernández,lucia.fernandez@gmail,01-04-2023,ES,27
+7,Pedro Ruiz,pedro.ruiz@yahoo.com,2023.05.10,ES,
+8,Laura Sánchez,laura.sanchez@gmail.com,2023-06-01,ES,38
+9,Miguel Ángel,miguel.angel@gmail.com,2023/06/15,MX,52
+10,Sofía Martín,sofia.martin@gmail.com,2023-07-01,ES,31
+11,Diego Navarro,diego.navarro@outlook.com,2023-07-12,ES,26
+12,Elena Prieto,elena.prieto@empresa.es,12/08/2023,ES,40
+13,Raúl Ortega,raul.ortega@dominio.co,2023/08/20,CO,33
+14,Patricia Mora,patricia.mora@gmail.com,2023.09.01,ES,28
+15,Hugo Vidal,hugo.vidal@gmail.com,01/10/2023,ES,37
+16,Nuria Cano,nuria.cano@hotmail.com,2023-10-15,ES,44
+17,Adrián Sanz,adrian.sanz@yahoo.es,2023/11/05,ES,19
+18,Claudia Ríos,claudia.rios@gmail.com,2023-11-31,ES,25
+19,Óscar Peña,oscar.pena@gmail.com,2023-12-01,ES,0
+20,Teresa León,teresa.leon@gmail.com,2023-12-02,ES,-3
+21,Ismael Gil,israel.gil@gmail.com,2023-12-03,ES,abc
+22,Verónica Rey,veronica.rey@gmail.com,2023-12-04,ES,31
+23,  ,blank.name@gmail.com,2023-12-05,ES,22
+24,Lola Vázquez,lola.vazquez@gmail.com,2023-13-01,ES,30
+25,Martín Sáez,martin.saez@gmail.com,31/12/2023,ES,39
+26,Inés Pardo,ines.pardo@gmail.com,2023/02/29,ES,27
+27,Samuel Roca,samuel.roca@gmail.com,29/02/2024,ES,27
+28,Paula Nieto,paula.nieto@gmail.com,2024-02-29,ES,27
+29,Noelia Soler,noelia.soler@gmail.com,2024/03/10,ES,18
+30,Gonzalo Alba,gonzalo.alba@gmail.com,2024.03.11,ES,65
+31,Beatriz Roca,beatriz.roca@gmail.com,11-03-2024,ES,34
+32,Andrés Núñez,andres.nunez@gmail.com,2024-03-12,ES,120
+33,Sara Rivas,sara.rivas@gmail.com,2024-03-13,ES,121
+34,Iván Cruz,ivan.cruz@gmail.com,2024-03-14,ES,17
+35,Ángela Mena,angela.mena@gmail.com,2024-03-15,ES,16
+36,Álex Marín,alex.marin@gmail.com,2024-03-16,ES,35
+37,Marcos Gil,marcos.gil@gmail.com,2024-03-17,ES,36
+38,Silvia Soto,silvia.soto@gmail.com,2024-03-18,ES,37
+39,Celia Ochoa,celia.ochoa@gmail.com,2024-03-19,ES,38
+40,Irene Vera,irene.vera@gmail.com,2024-03-20,ES,39
+41,Daniela Rivas,daniela.rivas@gmail.com,2024-03-21,ES,40
+42,Rubén Dávila,ruben.davila@gmail.com,2024-03-22,ES,41
+43,Aitana Pons,aitana.pons@gmail.com,2024-03-23,ES,42
+44,Joel Campos,joel.campos@gmail.com,2024-03-24,ES,43
+45,Tomás Llorente,tomas.llorente@gmail.com,2024-03-25,ES,44
+46,Marina Piqué,marina.pique@gmail.com,2024-03-26,ES,45
+47,Oriol Ferrer,oriol.ferrer@gmail.com,2024-03-27,ES,46
+48,Marta Serra,marta.serra@gmail.com,2024-03-28,ES,47
+49,Cristina Roig,cristina.roig@gmail.com,2024-03-29,ES,48
+50,Pablo Vila,pablo.vila@gmail.com,2024-03-30,ES,49
+51,Carla Rey,carla.rey@gmail.com,2024-03-31,ES,50
+52,Jaime Sala,jaime.sala@gmail.com,2024-04-01,ES,51
+53,Raquel Fábregas,raquel.fabregas@gmail.com,2024-04-02,ES,52
+54,Alba Costa,alba.costa@gmail.com,2024-04-03,ES,53
+55,Bruno Costa,bruno.costa@gmail.com,2024-04-04,ES,54
+56,Alba Costa,alba.costa@gmail.com,2024-04-05,ES,53
+57,Bruno Costa,bruno.costa@gmail.com,2024-04-06,ES,54
+58,Usuario SinAt,sinatgmail.com,2024-04-07,ES,33
+59,Usuario DobleAt,doble@@gmail.com,2024-04-08,ES,33
+60,Usuario SinPunto,sinpunto@gmail,2024-04-09,ES,33
+61,Usuario ConEspacios, usuario.espacios@gmail.com ,2024-04-10,ES,33
+62,Usuario TLD1,usuario@dominio.c,2024-04-11,ES,33
+63,Usuario TLD2,usuario@dominio.123,2024-04-12,ES,33
+64,Usuario Raro,usuario..raro@gmail.com,2024-04-13,ES,33
+65,Usuario Guion,usuario-guion@dominio.com,2024-04-14,ES,33
+66,Usuario Plus,usuario+tag@gmail.com,2024-04-15,ES,33
+67,Usuario Subdominio,usuario@mail.sub.dominio.com,2024-04-16,ES,33
+68,Usuario Mayus,USUARIO.MAYUS@GMAIL.COM,2024-04-17,ES,33
+69,Usuario EspacioEnMedio,usuario @gmail.com,2024-04-18,ES,33
+70,Usuario PuntoInicial,.punto@gmail.com,2024-04-19,ES,33
+71,Usuario PuntoFinal,punto.@gmail.com,2024-04-20,ES,33
+72,Usuario DominioGuion,usuario@do-minio.com,2024-04-21,ES,33
+73,Usuario DominioPunto,usuario@dominio..com,2024-04-22,ES,33
+74,Usuario SinNombre,@gmail.com,2024-04-23,ES,33
+75,Usuario SinDominio,usuario@,2024-04-24,ES,33
+76,Usuario Unicode,usuário@gmail.com,2024-04-25,ES,33
+77,Fecha Texto,fecha.texto@gmail.com,ayer,ES,33
+78,Fecha Vacía,fecha.vacia@gmail.com,,ES,33
+79,Fecha 0,fecha.cero@gmail.com,0000-01-01,ES,33
+80,Fecha Incompleta,fecha.incompleta@gmail.com,2024-04,ES,33
+81,Fecha DiaMes,fecha.diam es@gmail.com,10/04/2024,ES,33
+82,Edad Vacia,edad.vacia@gmail.com,2024-04-26,ES,
+83,Edad Espacios,edad.espacios@gmail.com,2024-04-27,ES,  
+84,Edad Float,edad.float@gmail.com,2024-04-28,ES,33.5
+85,Edad Texto,edad.texto@gmail.com,2024-04-29,ES,treinta
+86,Edad MuyAlta,edad.muyalta@gmail.com,2024-04-30,ES,999
+87,Edad Negativa,edad.negativa@gmail.com,2024-05-01,ES,-1
+88,Nombre Nulo,,nombre.nulo@gmail.com,2024-05-02,ES,33
+89,Nombre Espacios,   ,nombre.espacios@gmail.com,2024-05-03,ES,33
+90,Email Upper Repetido,USUARIO.MAYUS@GMAIL.COM,2024-05-04,ES,33
+91,Email Case Variado,usuario.mayus@gmail.com,2024-05-05,ES,33
+92,Duplicado ConEspacios, usuario.espacios@gmail.com ,2024-05-06,ES,33
+93,Duplicado Normal,usuario.espacios@gmail.com,2024-05-07,ES,33
+94,Fecha DD-MM-YYYY,ddmmyyyy@gmail.com,25-12-2023,ES,33
+95,Fecha MM-DD-YYYY,mmdyyyy@gmail.com,12-25-2023,ES,33
+96,Fecha Slash Ambigua,ambigua@gmail.com,03/04/2024,ES,33
+97,Fecha Slash Ambigua2,ambigua2@gmail.com,04/03/2024,ES,33
+98,Email TrailingDot,trail.dot@gmail.com.,2024-05-08,ES,33
+99,Email LeadingSpace, lead.space@gmail.com,2024-05-09,ES,33
+100,Email Coma,"email,coma@gmail.com",2024-05-10,ES,33

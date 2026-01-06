@@ -1,0 +1,21 @@
+{
+  "dt_sec": 5.0,
+  "windows": {
+    "deriv_samples": 12,
+    "flat_samples": 60
+  },
+  "deriv_p99": {
+    "temperature": 0.5163333333333332,
+    "humidity": 2.0799216666666664,
+    "light": 93.553905,
+    "pH": 0.20933333333333332,
+    "electrical_conductivity": 0.15572549999999996
+  },
+  "flat_std_p01": {
+    "temperature": 1.2377355850628156,
+    "humidity": 4.926434976930125,
+    "light": 221.25194434914573,
+    "pH": 0.4934605978007836,
+    "electrical_conductivity": 0.3714730259918527
+  }
+}
