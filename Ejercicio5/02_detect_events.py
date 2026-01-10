@@ -67,7 +67,7 @@ print(
 # 2) Remove gravity and slow orientation changes
 # -------------------------
 # Time scale (in seconds) considered "slow"
-slow_component_time_constant_seconds = 2.0
+slow_component_time_constant_seconds = 10.0
 
 # Convert to samples
 slow_component_window_samples = int(
@@ -100,11 +100,11 @@ data["dynamic_acceleration"] = dynamic_acceleration
 # 3) Convert dynamic motion into activity energy (RMS)
 # -------------------------
 # Time window to compute motion energy
-energy_window_seconds = 2.0
+energy_window_seconds = 4.0
 
 energy_window_samples = int(
     max(
-        3,
+        5,
         round(energy_window_seconds / sampling_period_seconds)
     )
 )
@@ -177,10 +177,10 @@ print(
 # 5) Detect activity events using hysteresis and persistence
 # -------------------------
 
-high_activity_threshold = data["motion_energy_rms"].quantile(0.70)
+high_activity_threshold = data["motion_energy_rms"].quantile(0.65)
 low_activity_threshold = data["motion_energy_rms"].quantile(0.50)
 
-minimum_active_time_seconds = 3.0
+minimum_active_time_seconds = 5.0
 minimum_rest_time_seconds = 5.0
 
 minimum_active_samples = int(
@@ -239,6 +239,76 @@ print(
     f"Activity ON: {len(activity_start_times)}, "
     f"Activity OFF: {len(activity_end_times)}"
 )
+
+# -------------------------
+# 6b) Characterize detected active segments (for later filtering)
+# -------------------------
+
+# Build (start, end) pairs robustly
+# If we start in active state, prepend a start at the beginning
+if data["activity_state_estimated"].iloc[0] == 1:
+    activity_start_times = np.insert(activity_start_times, 0, data["time_seconds"].iloc[0])
+
+# If we end in active state, append an end at the end
+if data["activity_state_estimated"].iloc[-1] == 1:
+    activity_end_times = np.append(activity_end_times, data["time_seconds"].iloc[-1])
+
+segment_summaries = []
+
+pre_window_seconds = 2.0   # window before ON to estimate baseline
+post_window_seconds = 2.0  # window after ON to estimate onset response
+
+pre_window_samples = int(round(pre_window_seconds / sampling_period_seconds))
+post_window_samples = int(round(post_window_seconds / sampling_period_seconds))
+
+time_array = data["time_seconds"].to_numpy()
+energy_array = data["motion_energy_rms"].to_numpy()
+
+for segment_index, (t_start, t_end) in enumerate(zip(activity_start_times, activity_end_times)):
+    # Indices for the segment
+    start_idx = int(np.searchsorted(time_array, t_start, side="left"))
+    end_idx = int(np.searchsorted(time_array, t_end, side="right"))
+
+    segment_energy = energy_array[start_idx:end_idx]
+    if len(segment_energy) == 0:
+        continue
+
+    duration_seconds = time_array[end_idx - 1] - time_array[start_idx]
+    mean_energy = float(np.mean(segment_energy))
+    peak_energy = float(np.max(segment_energy))
+
+    # Baseline energy before event start (if available)
+    baseline_start_idx = max(0, start_idx - pre_window_samples)
+    baseline_energy = float(np.mean(energy_array[baseline_start_idx:start_idx])) if start_idx > 0 else float(energy_array[start_idx])
+
+    # Energy right after onset (if available)
+    onset_end_idx = min(len(energy_array), start_idx + post_window_samples)
+    onset_energy = float(np.mean(energy_array[start_idx:onset_end_idx]))
+
+    onset_jump = onset_energy - baseline_energy
+
+    segment_summaries.append({
+        "segment_index": segment_index,
+        "start_time_s": float(t_start),
+        "end_time_s": float(t_end),
+        "duration_s": float(duration_seconds),
+        "mean_energy": mean_energy,
+        "peak_energy": peak_energy,
+        "baseline_energy_pre_on": baseline_energy,
+        "onset_energy_post_on": onset_energy,
+        "onset_jump": float(onset_jump),
+    })
+
+segments_df = pd.DataFrame(segment_summaries)
+
+# Sort by peak energy (often useful)
+segments_df_sorted = segments_df.sort_values(by="peak_energy", ascending=False)
+
+print("\nTop 10 segments by peak energy:")
+print(segments_df_sorted.head(10).to_string(index=False))
+
+print("\nSegment duration statistics (s):")
+print(segments_df["duration_s"].describe().to_string())
 
 # -------------------------
 # 7) Visualization for engineering validation
